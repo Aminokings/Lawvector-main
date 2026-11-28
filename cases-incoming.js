@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-11-27
+   Written: 2026-11-28
    ================================================================== */
-const INCOMING_UPDATED = '2026-11-27';
+const INCOMING_UPDATED = '2026-11-28';
 const INCOMING = [
 {id:'i-civ-2026-1542', t:'Secretary of State for the Home Department v Mahad Muumin',
  cite:'[2026] EWCA Civ 1542', date:'2026-11-27', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -124,6 +124,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1566', date:'2026-11-17', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1566', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1571', t:'R v Billy David Stokoe',
+ cite:'[2026] EWCA Crim 1571', date:'2026-11-17', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1571', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1462', t:'Dr Ebenezer Adodo v Argos Limited',
  cite:'[2026] EWCA Civ 1462', date:'2026-11-13', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1462', srcName:'Judgment (National Archives)'},
@@ -171,8 +175,4 @@ const INCOMING = [
 {id:'i-crim-2026-1441', t:'Kristopher Bloomfield v R',
  cite:'[2026] EWCA Crim 1441', date:'2026-11-11', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1441', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1446', t:'Jen & Jamie Limited v The Secretary of State for the Home Department',
- cite:'[2026] EWCA Civ 1446', date:'2026-11-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1446', srcName:'Judgment (National Archives)'},
 ];
