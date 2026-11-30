@@ -12,10 +12,14 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-11-29
+   Written: 2026-11-30
    ================================================================== */
-const INCOMING_UPDATED = '2026-11-29';
+const INCOMING_UPDATED = '2026-11-30';
 const INCOMING = [
+{id:'i-civ-2026-1572', t:'C (A Child: Parental Responsibility: Adoption)',
+ cite:'[2026] EWCA Civ 1572', date:'2026-11-30', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1572', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1542', t:'Secretary of State for the Home Department v Mahad Muumin',
  cite:'[2026] EWCA Civ 1542', date:'2026-11-27', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1542', srcName:'Judgment (National Archives)'},
@@ -171,8 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1447', t:'Secretary of State for the Home Department v Frantisek Barus',
  cite:'[2026] EWCA Civ 1447', date:'2026-11-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1447', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1441', t:'Kristopher Bloomfield v R',
- cite:'[2026] EWCA Crim 1441', date:'2026-11-11', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1441', srcName:'Judgment (National Archives)'},
 ];
