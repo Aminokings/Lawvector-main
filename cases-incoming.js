@@ -12,10 +12,26 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-11-30
+   Written: 2026-12-02
    ================================================================== */
-const INCOMING_UPDATED = '2026-11-30';
+const INCOMING_UPDATED = '2026-12-02';
 const INCOMING = [
+{id:'i-civ-2026-1575', t:'Finco International AG v Integra Petrochemicals Europe AG',
+ cite:'[2026] EWCA Civ 1575', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1575', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1559', t:'Ransley, R (on the application of) v Ashford Borough Council',
+ cite:'[2026] EWCA Civ 1559', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1559', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1567', t:'Mohammed Yusuf Yaqub, R (on the application of) v Manchester University NHS Foundation Trust & Ors',
+ cite:'[2026] EWCA Civ 1567', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1567', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-156', t:'Jonathan Bevan v Ministry of Defence',
+ cite:'[2026] EWCA Civ 156', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/156', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1572', t:'C (A Child: Parental Responsibility: Adoption)',
  cite:'[2026] EWCA Civ 1572', date:'2026-11-30', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1572', srcName:'Judgment (National Archives)'},
@@ -159,20 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1440', t:'The Commissioners for HMRC v Hugh Edward Mark Osmond & Anor',
  cite:'[2026] EWCA Civ 1440', date:'2026-11-12', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1440', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1540', t:'R v Devonne Claxton',
- cite:'[2026] EWCA Crim 1540', date:'2026-11-12', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1540', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1550', t:'R v Daryl German & Ors',
- cite:'[2026] EWCA Crim 1550', date:'2026-11-12', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1550', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1445', t:'G (A Child: Leave to Oppose Adoption)',
- cite:'[2026] EWCA Civ 1445', date:'2026-11-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1445', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1447', t:'Secretary of State for the Home Department v Frantisek Barus',
- cite:'[2026] EWCA Civ 1447', date:'2026-11-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1447', srcName:'Judgment (National Archives)'},
 ];
