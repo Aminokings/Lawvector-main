@@ -12,10 +12,38 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-02
+   Written: 2026-12-03
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-02';
+const INCOMING_UPDATED = '2026-12-03';
 const INCOMING = [
+{id:'i-uksc-2026-41', t:'R v Field',
+ cite:'[2026] UKSC 41', date:'2026-12-02', court:'UK Supreme Court', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/41', srcName:'Judgment (National Archives)'},
+
+{id:'i-uksc-2026-39', t:'Rice v Wicked Vision Limited',
+ cite:'[2026] UKSC 39', date:'2026-12-02', court:'UK Supreme Court', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/39', srcName:'Judgment (National Archives)'},
+
+{id:'i-uksc-2026-40', t:'Optis Cellular Technology LLC and others v Apple Retail UK Ltd and others',
+ cite:'[2026] UKSC 40', date:'2026-12-02', court:'UK Supreme Court', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/40', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1577', t:'B (A Child), Re',
+ cite:'[2026] EWCA Civ 1577', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1577', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1578', t:'C & M Wealth International Ltd v Jason Smith',
+ cite:'[2026] EWCA Civ 1578', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1578', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1573', t:'Jul Levi v Seila Levi',
+ cite:'[2026] EWCA Civ 1573', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1573', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1568', t:'Melake Tesfu v London Borough of Haringey',
+ cite:'[2026] EWCA Civ 1568', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1568', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1575', t:'Finco International AG v Integra Petrochemicals Europe AG',
  cite:'[2026] EWCA Civ 1575', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1575', srcName:'Judgment (National Archives)'},
@@ -147,32 +175,4 @@ const INCOMING = [
 {id:'i-crim-2026-1571', t:'R v Billy David Stokoe',
  cite:'[2026] EWCA Crim 1571', date:'2026-11-17', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1571', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1462', t:'Dr Ebenezer Adodo v Argos Limited',
- cite:'[2026] EWCA Civ 1462', date:'2026-11-13', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1462', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1457', t:'Alex Pabon & Ors v R (LIBOR and EURIBOR appeals) (Judgment on consequential orders)',
- cite:'[2026] EWCA Crim 1457', date:'2026-11-13', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1457', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1458', t:'Christian Bittar v R',
- cite:'[2026] EWCA Crim 1458', date:'2026-11-13', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1458', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1443', t:'Kieron Goodwin v R',
- cite:'[2026] EWCA Crim 1443', date:'2026-11-13', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1443', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1551', t:'R v Abbas Hussain',
- cite:'[2026] EWCA Crim 1551', date:'2026-11-13', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1551', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1564', t:'R v Jake Dodsworth',
- cite:'[2026] EWCA Crim 1564', date:'2026-11-13', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1564', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1440', t:'The Commissioners for HMRC v Hugh Edward Mark Osmond & Anor',
- cite:'[2026] EWCA Civ 1440', date:'2026-11-12', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1440', srcName:'Judgment (National Archives)'},
 ];
