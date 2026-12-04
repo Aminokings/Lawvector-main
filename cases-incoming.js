@@ -12,10 +12,14 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-03
+   Written: 2026-12-04
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-03';
+const INCOMING_UPDATED = '2026-12-04';
 const INCOMING = [
+{id:'i-crim-2026-1579', t:'R v Robert Venables KC',
+ cite:'[2026] EWCA Crim 1579', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1579', srcName:'Judgment (National Archives)'},
+
 {id:'i-uksc-2026-41', t:'R v Field',
  cite:'[2026] UKSC 41', date:'2026-12-02', court:'UK Supreme Court', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/41', srcName:'Judgment (National Archives)'},
@@ -124,6 +128,10 @@ const INCOMING = [
  cite:'[2026] EWCA Civ 1502', date:'2026-11-24', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1502', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1588', t:'R v Alfie Fossey',
+ cite:'[2026] EWCA Crim 1588', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1588', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1501', t:'Secretary of State for the Home Department v Mohammed Mubeen Agha Aslam',
  cite:'[2026] EWCA Civ 1501', date:'2026-11-23', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1501', srcName:'Judgment (National Archives)'},
@@ -152,6 +160,10 @@ const INCOMING = [
  cite:'[2026] EWCA Civ 1487', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1487', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1587', t:'R v Nwatu Berhane',
+ cite:'[2026] EWCA Crim 1587', date:'2026-11-20', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1587', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1464', t:'Swindon Borough Council v Thames Water Utilities Limited, R (on the application of)',
  cite:'[2026] EWCA Civ 1464', date:'2026-11-19', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1464', srcName:'Judgment (National Archives)'},
@@ -163,16 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1465', t:'Morris Homes Limited & Anor, R (on the application of) v Secretary of State for Housing, Communities and Local Government',
  cite:'[2026] EWCA Civ 1465', date:'2026-11-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1465', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1565', t:'R v Mandeep Thiara',
- cite:'[2026] EWCA Crim 1565', date:'2026-11-17', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1565', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1566', t:'R v Wayne Davis',
- cite:'[2026] EWCA Crim 1566', date:'2026-11-17', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1566', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1571', t:'R v Billy David Stokoe',
- cite:'[2026] EWCA Crim 1571', date:'2026-11-17', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1571', srcName:'Judgment (National Archives)'},
 ];
