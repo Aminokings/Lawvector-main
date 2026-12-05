@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-04
+   Written: 2026-12-05
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-04';
+const INCOMING_UPDATED = '2026-12-05';
 const INCOMING = [
 {id:'i-crim-2026-1579', t:'R v Robert Venables KC',
  cite:'[2026] EWCA Crim 1579', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
@@ -132,6 +132,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1588', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1588', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1592', t:'R v Santiago Saavedra',
+ cite:'[2026] EWCA Crim 1592', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1592', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1501', t:'Secretary of State for the Home Department v Mohammed Mubeen Agha Aslam',
  cite:'[2026] EWCA Civ 1501', date:'2026-11-23', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1501', srcName:'Judgment (National Archives)'},
@@ -171,8 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1466', t:'Almacantar Centre Point Nominee No.1 Limited & Anor v Penelope Claire de Valk & Ors',
  cite:'[2026] EWCA Civ 1466', date:'2026-11-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1466', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1465', t:'Morris Homes Limited & Anor, R (on the application of) v Secretary of State for Housing, Communities and Local Government',
- cite:'[2026] EWCA Civ 1465', date:'2026-11-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1465', srcName:'Judgment (National Archives)'},
 ];
