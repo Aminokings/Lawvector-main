@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-05
+   Written: 2026-12-06
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-05';
+const INCOMING_UPDATED = '2026-12-06';
 const INCOMING = [
 {id:'i-crim-2026-1579', t:'R v Robert Venables KC',
  cite:'[2026] EWCA Crim 1579', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
