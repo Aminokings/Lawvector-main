@@ -12,10 +12,14 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-07
+   Written: 2026-12-08
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-07';
+const INCOMING_UPDATED = '2026-12-08';
 const INCOMING = [
+{id:'i-civ-2026-1600', t:'Ann Fulton v Adrian Peter James Ball & Anor',
+ cite:'[2026] EWCA Civ 1600', date:'2026-12-08', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1600', srcName:'Judgment (National Archives)'},
+
 {id:'i-crim-2026-1579', t:'R v Robert Venables KC',
  cite:'[2026] EWCA Crim 1579', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1579', srcName:'Judgment (National Archives)'},
@@ -120,6 +124,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1533', date:'2026-11-25', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1533', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1602', t:'R v Abdul Ademoye',
+ cite:'[2026] EWCA Crim 1602', date:'2026-11-25', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1602', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1493', t:'Nadine Morgan Gould & Anor v Carol Esteban',
  cite:'[2026] EWCA Civ 1493', date:'2026-11-24', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1493', srcName:'Judgment (National Archives)'},
@@ -167,12 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1487', t:'Pradeep Morjaria & Ors v Camran Mirzna & Ors',
  cite:'[2026] EWCA Civ 1487', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1487', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1587', t:'R v Nwatu Berhane',
- cite:'[2026] EWCA Crim 1587', date:'2026-11-20', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1587', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1464', t:'Swindon Borough Council v Thames Water Utilities Limited, R (on the application of)',
- cite:'[2026] EWCA Civ 1464', date:'2026-11-19', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1464', srcName:'Judgment (National Archives)'},
 ];
