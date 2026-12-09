@@ -12,10 +12,18 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-08
+   Written: 2026-12-09
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-08';
+const INCOMING_UPDATED = '2026-12-09';
 const INCOMING = [
+{id:'i-crim-2026-1589', t:'R v Liam Anthony Dawson',
+ cite:'[2026] EWCA Crim 1589', date:'2026-12-09', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1589', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1593', t:'R v Lawrence Nigel Jones',
+ cite:'[2026] EWCA Crim 1593', date:'2026-12-09', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1593', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1600', t:'Ann Fulton v Adrian Peter James Ball & Anor',
  cite:'[2026] EWCA Civ 1600', date:'2026-12-08', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1600', srcName:'Judgment (National Archives)'},
@@ -104,6 +112,10 @@ const INCOMING = [
  cite:'[2026] EWCA Civ 1546', date:'2026-11-26', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1546', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1622', t:'R v Alsayid Abdul-Khalik',
+ cite:'[2026] EWCA Crim 1622', date:'2026-11-26', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1622', srcName:'Judgment (National Archives)'},
+
 {id:'i-uksc-2026-38', t:'Stenner v Teignbridge District Council',
  cite:'[2026] UKSC 38', date:'2026-11-25', court:'UK Supreme Court', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/38', srcName:'Judgment (National Archives)'},
@@ -148,6 +160,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1597', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1597', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1956', t:'R v Rhydian Lyn Rhys Jamieson',
+ cite:'[2026] EWCA Crim 1956', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1956', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1501', t:'Secretary of State for the Home Department v Mohammed Mubeen Agha Aslam',
  cite:'[2026] EWCA Civ 1501', date:'2026-11-23', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1501', srcName:'Judgment (National Archives)'},
@@ -159,20 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1485', t:'London Borough of Enfield v Bakshi Tarenjit Singh Lamba',
  cite:'[2026] EWCA Civ 1485', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1485', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1476', t:'Mex Group Worldwide Limited v Stewart Owen Ford & Ors',
- cite:'[2026] EWCA Civ 1476', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1476', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1483', t:'Island Park (Medway) Limited & Anor v Ian Dunkley & Anor',
- cite:'[2026] EWCA Civ 1483', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1483', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1486', t:'MS \'V1\' GmbH & Co KG & Anor v SY Co Ltd',
- cite:'[2026] EWCA Civ 1486', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1486', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1487', t:'Pradeep Morjaria & Ors v Camran Mirzna & Ors',
- cite:'[2026] EWCA Civ 1487', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1487', srcName:'Judgment (National Archives)'},
 ];
