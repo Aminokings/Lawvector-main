@@ -12,10 +12,14 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-09
+   Written: 2026-12-10
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-09';
+const INCOMING_UPDATED = '2026-12-10';
 const INCOMING = [
+{id:'i-civ-2026-1599', t:'Getty Images (US) Inc & Ors v Stability AI Limited',
+ cite:'[2026] EWCA Civ 1599', date:'2026-12-10', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599', srcName:'Judgment (National Archives)'},
+
 {id:'i-crim-2026-1589', t:'R v Liam Anthony Dawson',
  cite:'[2026] EWCA Crim 1589', date:'2026-12-09', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1589', srcName:'Judgment (National Archives)'},
@@ -171,8 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1484', t:'Peter Scholey Dunn v Kostas Kazolides',
  cite:'[2026] EWCA Civ 1484', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1484', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1485', t:'London Borough of Enfield v Bakshi Tarenjit Singh Lamba',
- cite:'[2026] EWCA Civ 1485', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1485', srcName:'Judgment (National Archives)'},
 ];
