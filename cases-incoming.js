@@ -12,13 +12,25 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-10
+   Written: 2026-12-11
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-10';
+const INCOMING_UPDATED = '2026-12-11';
 const INCOMING = [
+{id:'i-civ-2026-1595', t:'Sajida Faizi v Westminster City Council',
+ cite:'[2026] EWCA Civ 1595', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1595', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1598', t:'Sheila Mary Kempthorne v Ruth Elizabeth Maile & Anor',
+ cite:'[2026] EWCA Civ 1598', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1598', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1599', t:'Getty Images (US) Inc & Ors v Stability AI Limited',
  cite:'[2026] EWCA Civ 1599', date:'2026-12-10', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1627', t:'Nadeem Siam (Committal Appeal), Re',
+ cite:'[2026] EWCA Civ 1627', date:'2026-12-10', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1627', srcName:'Judgment (National Archives)'},
 
 {id:'i-crim-2026-1589', t:'R v Liam Anthony Dawson',
  cite:'[2026] EWCA Crim 1589', date:'2026-12-09', court:'Court of Appeal (Criminal Division)', iso:'GBR',
@@ -163,16 +175,4 @@ const INCOMING = [
 {id:'i-crim-2026-1597', t:'R v Ryan James McCormick',
  cite:'[2026] EWCA Crim 1597', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1597', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1956', t:'R v Rhydian Lyn Rhys Jamieson',
- cite:'[2026] EWCA Crim 1956', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1956', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1501', t:'Secretary of State for the Home Department v Mohammed Mubeen Agha Aslam',
- cite:'[2026] EWCA Civ 1501', date:'2026-11-23', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1501', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1484', t:'Peter Scholey Dunn v Kostas Kazolides',
- cite:'[2026] EWCA Civ 1484', date:'2026-11-20', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1484', srcName:'Judgment (National Archives)'},
 ];
