@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-12
+   Written: 2026-12-13
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-12';
+const INCOMING_UPDATED = '2026-12-13';
 const INCOMING = [
 {id:'i-civ-2026-1595', t:'Sajida Faizi v Westminster City Council',
  cite:'[2026] EWCA Civ 1595', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
