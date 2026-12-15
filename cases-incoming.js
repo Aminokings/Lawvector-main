@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-13
+   Written: 2026-12-15
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-13';
+const INCOMING_UPDATED = '2026-12-15';
 const INCOMING = [
 {id:'i-civ-2026-1595', t:'Sajida Faizi v Westminster City Council',
  cite:'[2026] EWCA Civ 1595', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -23,6 +23,10 @@ const INCOMING = [
 {id:'i-civ-2026-1598', t:'Sheila Mary Kempthorne v Ruth Elizabeth Maile & Anor',
  cite:'[2026] EWCA Civ 1598', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1598', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1626', t:'Secretary of State for the Home Department v Bruno Joao Felix Navalha',
+ cite:'[2026] EWCA Civ 1626', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1626', srcName:'Judgment (National Archives)'},
 
 {id:'i-civ-2026-1599', t:'Getty Images (US) Inc & Ors v Stability AI Limited',
  cite:'[2026] EWCA Civ 1599', date:'2026-12-10', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -44,9 +48,17 @@ const INCOMING = [
  cite:'[2026] EWCA Civ 1600', date:'2026-12-08', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1600', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1630', t:'R v Arman Ghambari',
+ cite:'[2026] EWCA Crim 1630', date:'2026-12-04', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1630', srcName:'Judgment (National Archives)'},
+
 {id:'i-crim-2026-1579', t:'R v Robert Venables KC',
  cite:'[2026] EWCA Crim 1579', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1579', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1631', t:'R v Martyn Kevin Mayger',
+ cite:'[2026] EWCA Crim 1631', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1631', srcName:'Judgment (National Archives)'},
 
 {id:'i-uksc-2026-41', t:'R v Field',
  cite:'[2026] UKSC 41', date:'2026-12-02', court:'UK Supreme Court', iso:'GBR',
@@ -132,6 +144,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1622', date:'2026-11-26', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1622', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1632', t:'R v Paul Topham',
+ cite:'[2026] EWCA Crim 1632', date:'2026-11-26', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1632', srcName:'Judgment (National Archives)'},
+
 {id:'i-uksc-2026-38', t:'Stenner v Teignbridge District Council',
  cite:'[2026] UKSC 38', date:'2026-11-25', court:'UK Supreme Court', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/38', srcName:'Judgment (National Archives)'},
@@ -159,20 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1493', t:'Nadine Morgan Gould & Anor v Carol Esteban',
  cite:'[2026] EWCA Civ 1493', date:'2026-11-24', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1493', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1502', t:'JSC "Kazan Oil Plant" v Aves Trade DMCC',
- cite:'[2026] EWCA Civ 1502', date:'2026-11-24', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1502', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1588', t:'R v Alfie Fossey',
- cite:'[2026] EWCA Crim 1588', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1588', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1592', t:'R v Santiago Saavedra',
- cite:'[2026] EWCA Crim 1592', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1592', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1597', t:'R v Ryan James McCormick',
- cite:'[2026] EWCA Crim 1597', date:'2026-11-24', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1597', srcName:'Judgment (National Archives)'},
 ];
