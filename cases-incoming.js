@@ -16,6 +16,14 @@
    ================================================================== */
 const INCOMING_UPDATED = '2026-12-16';
 const INCOMING = [
+{id:'i-civ-2026-1633', t:'James Borg-Oliver v Alfred McCaughran & Ors',
+ cite:'[2026] EWCA Civ 1633', date:'2026-12-16', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1633', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1644', t:'Secretary of State for the Home Department v ABW, R (on the application of)',
+ cite:'[2026] EWCA Civ 1644', date:'2026-12-16', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1644', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1611', t:'PS v The Secretary of State for the Home Department',
  cite:'[2026] EWCA Civ 1611', date:'2026-12-15', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1611', srcName:'Judgment (National Archives)'},
@@ -167,12 +175,4 @@ const INCOMING = [
 {id:'i-crim-2026-1632', t:'R v Paul Topham',
  cite:'[2026] EWCA Crim 1632', date:'2026-11-26', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1632', srcName:'Judgment (National Archives)'},
-
-{id:'i-uksc-2026-38', t:'Stenner v Teignbridge District Council',
- cite:'[2026] UKSC 38', date:'2026-11-25', court:'UK Supreme Court', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/38', srcName:'Judgment (National Archives)'},
-
-{id:'i-uksc-2026-37', t:'R (on the application of Foodrise Ltd (formerly Global Feedback Ltd)) v His Majesty\u2019s Treasury and others',
- cite:'[2026] UKSC 37', date:'2026-11-25', court:'UK Supreme Court', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/37', srcName:'Judgment (National Archives)'},
 ];
