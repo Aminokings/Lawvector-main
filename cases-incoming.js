@@ -12,10 +12,22 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-15
+   Written: 2026-12-16
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-15';
+const INCOMING_UPDATED = '2026-12-16';
 const INCOMING = [
+{id:'i-civ-2026-1611', t:'PS v The Secretary of State for the Home Department',
+ cite:'[2026] EWCA Civ 1611', date:'2026-12-15', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1611', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1623', t:'Laurence Pagden & Ors v Mark Robert Fry & Ors',
+ cite:'[2026] EWCA Civ 1623', date:'2026-12-15', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1623', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1625', t:'Kanish Fatima & Anor v The Secretary of State for the Home Department',
+ cite:'[2026] EWCA Civ 1625', date:'2026-12-15', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1625', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1595', t:'Sajida Faizi v Westminster City Council',
  cite:'[2026] EWCA Civ 1595', date:'2026-12-11', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1595', srcName:'Judgment (National Archives)'},
@@ -88,6 +100,10 @@ const INCOMING = [
  cite:'[2026] EWCA Civ 1568', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1568', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1634', t:'R v Shaggy Mabunda',
+ cite:'[2026] EWCA Crim 1634', date:'2026-12-02', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1634', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1575', t:'Finco International AG v Integra Petrochemicals Europe AG',
  cite:'[2026] EWCA Civ 1575', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1575', srcName:'Judgment (National Archives)'},
@@ -103,6 +119,10 @@ const INCOMING = [
 {id:'i-civ-2026-156', t:'Jonathan Bevan v Ministry of Defence',
  cite:'[2026] EWCA Civ 156', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/156', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1583', t:'R v Blake Dowling & Anor',
+ cite:'[2026] EWCA Crim 1583', date:'2026-12-01', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1583', srcName:'Judgment (National Archives)'},
 
 {id:'i-civ-2026-1572', t:'C (A Child: Parental Responsibility: Adoption)',
  cite:'[2026] EWCA Civ 1572', date:'2026-11-30', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -155,24 +175,4 @@ const INCOMING = [
 {id:'i-uksc-2026-37', t:'R (on the application of Foodrise Ltd (formerly Global Feedback Ltd)) v His Majesty\u2019s Treasury and others',
  cite:'[2026] UKSC 37', date:'2026-11-25', court:'UK Supreme Court', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/37', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1500', t:'Farooq, R (on the application of) v Secretary of State for the Home Department',
- cite:'[2026] EWCA Civ 1500', date:'2026-11-25', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1500', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1535', t:'Amin Dharmeshkumar v Secretary of State for Housing, Communities and Local Government & Anor',
- cite:'[2026] EWCA Civ 1535', date:'2026-11-25', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1535', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1533', t:'QMR & Anor v R',
- cite:'[2026] EWCA Crim 1533', date:'2026-11-25', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1533', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1602', t:'R v Abdul Ademoye',
- cite:'[2026] EWCA Crim 1602', date:'2026-11-25', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1602', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1493', t:'Nadine Morgan Gould & Anor v Carol Esteban',
- cite:'[2026] EWCA Civ 1493', date:'2026-11-24', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1493', srcName:'Judgment (National Archives)'},
 ];
