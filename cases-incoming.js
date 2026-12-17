@@ -12,10 +12,30 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-16
+   Written: 2026-12-17
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-16';
+const INCOMING_UPDATED = '2026-12-17';
 const INCOMING = [
+{id:'i-civ-2026-1639', t:'Secretary of State for the Home Department v Stephan Delano Chantre Gomes',
+ cite:'[2026] EWCA Civ 1639', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1639', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1652', t:'Justin Cohen v Paul Morrison & Ors',
+ cite:'[2026] EWCA Civ 1652', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1652', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1651', t:'Intact Insurance UK Limited & Ors v Equitas Insurance Limited',
+ cite:'[2026] EWCA Civ 1651', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1651', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1628', t:'Interbay Funding Ltd v David James Terence Forbes',
+ cite:'[2026] EWCA Civ 1628', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1628', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1653', t:'Douglas Homes Housing Incorporated v Alan Martin Dykes',
+ cite:'[2026] EWCA Civ 1653', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1653', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1633', t:'James Borg-Oliver v Alfred McCaughran & Ors',
  cite:'[2026] EWCA Civ 1633', date:'2026-12-16', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1633', srcName:'Judgment (National Archives)'},
@@ -155,24 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1545', t:'Kanlungan Migrant Centre v Undram Munkhbat & Ors',
  cite:'[2026] EWCA Civ 1545', date:'2026-11-26', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1545', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1536', t:'Cabo Concepts Limited & Anor v MGA Entertainment (UK) Limited & Anor',
- cite:'[2026] EWCA Civ 1536', date:'2026-11-26', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1536', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1544', t:'Paul Hewett v Toby Scott Whittaker',
- cite:'[2026] EWCA Civ 1544', date:'2026-11-26', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1544', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1546', t:'Ramandeep Singh & Anor, R (on the application of) v The Secretary of State for the Home Department',
- cite:'[2026] EWCA Civ 1546', date:'2026-11-26', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1546', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1622', t:'R v Alsayid Abdul-Khalik',
- cite:'[2026] EWCA Crim 1622', date:'2026-11-26', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1622', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1632', t:'R v Paul Topham',
- cite:'[2026] EWCA Crim 1632', date:'2026-11-26', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1632', srcName:'Judgment (National Archives)'},
 ];
