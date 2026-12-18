@@ -12,10 +12,22 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-17
+   Written: 2026-12-18
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-17';
+const INCOMING_UPDATED = '2026-12-18';
 const INCOMING = [
+{id:'i-civ-2026-1662', t:'Mohammad Hakim-Hashemi v The Secretary of State for the Home Department',
+ cite:'[2026] EWCA Civ 1662', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1662', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1656', t:'Muhammad Ajmal v The Secretary of State for the Home Department',
+ cite:'[2026] EWCA Civ 1656', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1656', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1668', t:'R v Wahhab Ashraf',
+ cite:'[2026] EWCA Crim 1668', date:'2026-12-18', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1668', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1639', t:'Secretary of State for the Home Department v Stephan Delano Chantre Gomes',
  cite:'[2026] EWCA Civ 1639', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1639', srcName:'Judgment (National Archives)'},
@@ -35,6 +47,10 @@ const INCOMING = [
 {id:'i-civ-2026-1653', t:'Douglas Homes Housing Incorporated v Alan Martin Dykes',
  cite:'[2026] EWCA Civ 1653', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1653', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1636', t:'Juned Ibrahim Patel & Ors v Clive Morris & Ors',
+ cite:'[2026] EWCA Civ 1636', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1636', srcName:'Judgment (National Archives)'},
 
 {id:'i-civ-2026-1633', t:'James Borg-Oliver v Alfred McCaughran & Ors',
  cite:'[2026] EWCA Civ 1633', date:'2026-12-16', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -100,6 +116,14 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1631', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1631', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1658', t:'R v Dale Cooper',
+ cite:'[2026] EWCA Crim 1658', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1658', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1659', t:'R v Neil Myers',
+ cite:'[2026] EWCA Crim 1659', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1659', srcName:'Judgment (National Archives)'},
+
 {id:'i-uksc-2026-41', t:'R v Field',
  cite:'[2026] UKSC 41', date:'2026-12-02', court:'UK Supreme Court', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/uksc/2026/41', srcName:'Judgment (National Archives)'},
@@ -132,6 +156,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1634', date:'2026-12-02', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1634', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1661', t:'R v Kevin Duffield',
+ cite:'[2026] EWCA Crim 1661', date:'2026-12-02', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1661', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1575', t:'Finco International AG v Integra Petrochemicals Europe AG',
  cite:'[2026] EWCA Civ 1575', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1575', srcName:'Judgment (National Archives)'},
@@ -147,32 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-156', t:'Jonathan Bevan v Ministry of Defence',
  cite:'[2026] EWCA Civ 156', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/156', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1583', t:'R v Blake Dowling & Anor',
- cite:'[2026] EWCA Crim 1583', date:'2026-12-01', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1583', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1572', t:'C (A Child: Parental Responsibility: Adoption)',
- cite:'[2026] EWCA Civ 1572', date:'2026-11-30', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1572', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1542', t:'Secretary of State for the Home Department v Mahad Muumin',
- cite:'[2026] EWCA Civ 1542', date:'2026-11-27', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1542', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1494', t:'Michael Saunders v The Commissioners for HMRC',
- cite:'[2026] EWCA Civ 1494', date:'2026-11-27', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1494', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1562', t:'Felix Ngole v Touchstone Leeds',
- cite:'[2026] EWCA Civ 1562', date:'2026-11-27', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1562', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1555', t:'R v QGO',
- cite:'[2026] EWCA Crim 1555', date:'2026-11-27', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1555', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1545', t:'Kanlungan Migrant Centre v Undram Munkhbat & Ors',
- cite:'[2026] EWCA Civ 1545', date:'2026-11-26', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1545', srcName:'Judgment (National Archives)'},
 ];
