@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-18
+   Written: 2026-12-19
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-18';
+const INCOMING_UPDATED = '2026-12-19';
 const INCOMING = [
 {id:'i-civ-2026-1662', t:'Mohammad Hakim-Hashemi v The Secretary of State for the Home Department',
  cite:'[2026] EWCA Civ 1662', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -27,6 +27,26 @@ const INCOMING = [
 {id:'i-crim-2026-1668', t:'R v Wahhab Ashraf',
  cite:'[2026] EWCA Crim 1668', date:'2026-12-18', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1668', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1635', t:'Stanmore College v Beaulah Banfield',
+ cite:'[2026] EWCA Civ 1635', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1635', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1638', t:'Secretary of State for the Home Department v Omar Basil Othman Al-Kaissy & Ors',
+ cite:'[2026] EWCA Civ 1638', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1638', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1655', t:'H-S-B (Children), Re',
+ cite:'[2026] EWCA Civ 1655', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1655', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1667', t:'R v Luke Brandon Williams',
+ cite:'[2026] EWCA Crim 1667', date:'2026-12-18', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1667', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1670', t:'R v Tyrone Tony McGibbon',
+ cite:'[2026] EWCA Crim 1670', date:'2026-12-18', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1670', srcName:'Judgment (National Archives)'},
 
 {id:'i-civ-2026-1639', t:'Secretary of State for the Home Department v Stephan Delano Chantre Gomes',
  cite:'[2026] EWCA Civ 1639', date:'2026-12-17', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -104,6 +124,14 @@ const INCOMING = [
  cite:'[2026] EWCA Civ 1600', date:'2026-12-08', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1600', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1657', t:'R v Cara Leach & Anor',
+ cite:'[2026] EWCA Crim 1657', date:'2026-12-08', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1657', srcName:'Judgment (National Archives)'},
+
+{id:'i-crim-2026-1681', t:'R v Christopher Leonard Allen',
+ cite:'[2026] EWCA Crim 1681', date:'2026-12-08', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1681', srcName:'Judgment (National Archives)'},
+
 {id:'i-crim-2026-1630', t:'R v Arman Ghambari',
  cite:'[2026] EWCA Crim 1630', date:'2026-12-04', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1630', srcName:'Judgment (National Archives)'},
@@ -147,32 +175,4 @@ const INCOMING = [
 {id:'i-civ-2026-1573', t:'Jul Levi v Seila Levi',
  cite:'[2026] EWCA Civ 1573', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1573', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1568', t:'Melake Tesfu v London Borough of Haringey',
- cite:'[2026] EWCA Civ 1568', date:'2026-12-02', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1568', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1634', t:'R v Shaggy Mabunda',
- cite:'[2026] EWCA Crim 1634', date:'2026-12-02', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1634', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1661', t:'R v Kevin Duffield',
- cite:'[2026] EWCA Crim 1661', date:'2026-12-02', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1661', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1575', t:'Finco International AG v Integra Petrochemicals Europe AG',
- cite:'[2026] EWCA Civ 1575', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1575', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1559', t:'Ransley, R (on the application of) v Ashford Borough Council',
- cite:'[2026] EWCA Civ 1559', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1559', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-1567', t:'Mohammed Yusuf Yaqub, R (on the application of) v Manchester University NHS Foundation Trust & Ors',
- cite:'[2026] EWCA Civ 1567', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1567', srcName:'Judgment (National Archives)'},
-
-{id:'i-civ-2026-156', t:'Jonathan Bevan v Ministry of Defence',
- cite:'[2026] EWCA Civ 156', date:'2026-12-01', court:'Court of Appeal (Civil Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/156', srcName:'Judgment (National Archives)'},
 ];
