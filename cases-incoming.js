@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-19
+   Written: 2026-12-20
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-19';
+const INCOMING_UPDATED = '2026-12-20';
 const INCOMING = [
 {id:'i-civ-2026-1662', t:'Mohammad Hakim-Hashemi v The Secretary of State for the Home Department',
  cite:'[2026] EWCA Civ 1662', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
