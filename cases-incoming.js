@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-21
+   Written: 2026-12-22
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-21';
+const INCOMING_UPDATED = '2026-12-22';
 const INCOMING = [
 {id:'i-civ-2026-1673', t:'Next Generation Holdings Limited & Anor v Alec Finch & Anor',
  cite:'[2026] EWCA Civ 1673', date:'2026-12-21', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -39,6 +39,18 @@ const INCOMING = [
 {id:'i-crim-2026-1688', t:'R v Brian Melusi Madaweni',
  cite:'[2026] EWCA Crim 1688', date:'2026-12-21', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1688', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1692', t:'Mario Makula v Secretary of State for the Home Department',
+ cite:'[2026] EWCA Civ 1692', date:'2026-12-21', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1692', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1683', t:'Martin Reiter v Caroline Bauer-Reiter',
+ cite:'[2026] EWCA Civ 1683', date:'2026-12-21', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1683', srcName:'Judgment (National Archives)'},
+
+{id:'i-civ-2026-1646', t:'Secretary of State for the Home Department v A3 & Ors',
+ cite:'[2026] EWCA Civ 1646', date:'2026-12-21', court:'Court of Appeal (Civil Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1646', srcName:'Judgment (National Archives)'},
 
 {id:'i-civ-2026-1662', t:'Mohammad Hakim-Hashemi v The Secretary of State for the Home Department',
  cite:'[2026] EWCA Civ 1662', date:'2026-12-18', court:'Court of Appeal (Civil Division)', iso:'GBR',
@@ -152,6 +164,10 @@ const INCOMING = [
  cite:'[2026] EWCA Crim 1691', date:'2026-12-09', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1691', srcName:'Judgment (National Archives)'},
 
+{id:'i-crim-2026-1696', t:'R v Mark Acklom',
+ cite:'[2026] EWCA Crim 1696', date:'2026-12-09', court:'Court of Appeal (Criminal Division)', iso:'GBR',
+ src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1696', srcName:'Judgment (National Archives)'},
+
 {id:'i-civ-2026-1600', t:'Ann Fulton v Adrian Peter James Ball & Anor',
  cite:'[2026] EWCA Civ 1600', date:'2026-12-08', court:'Court of Appeal (Civil Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1600', srcName:'Judgment (National Archives)'},
@@ -159,20 +175,4 @@ const INCOMING = [
 {id:'i-crim-2026-1657', t:'R v Cara Leach & Anor',
  cite:'[2026] EWCA Crim 1657', date:'2026-12-08', court:'Court of Appeal (Criminal Division)', iso:'GBR',
  src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1657', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1681', t:'R v Christopher Leonard Allen',
- cite:'[2026] EWCA Crim 1681', date:'2026-12-08', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1681', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1630', t:'R v Arman Ghambari',
- cite:'[2026] EWCA Crim 1630', date:'2026-12-04', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1630', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1579', t:'R v Robert Venables KC',
- cite:'[2026] EWCA Crim 1579', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1579', srcName:'Judgment (National Archives)'},
-
-{id:'i-crim-2026-1631', t:'R v Martyn Kevin Mayger',
- cite:'[2026] EWCA Crim 1631', date:'2026-12-03', court:'Court of Appeal (Criminal Division)', iso:'GBR',
- src:'https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/1631', srcName:'Judgment (National Archives)'},
 ];
