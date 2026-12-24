@@ -12,9 +12,9 @@
    Triage promotes an entry into cases-recent.js, where it gains a
    stream, an area, and a summary if it earns one. See UPDATING.md.
 
-   Written: 2026-12-23
+   Written: 2026-12-24
    ================================================================== */
-const INCOMING_UPDATED = '2026-12-23';
+const INCOMING_UPDATED = '2026-12-24';
 const INCOMING = [
 {id:'i-civ-2026-1673', t:'Next Generation Holdings Limited & Anor v Alec Finch & Anor',
  cite:'[2026] EWCA Civ 1673', date:'2026-12-21', court:'Court of Appeal (Civil Division)', iso:'GBR',
